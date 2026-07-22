@@ -1,4 +1,4 @@
-Proyecto 2: Sistema de Distribución de Ayuda Humanitaria
+Proyecto: Sistema de Distribución de Ayuda Humanitaria
 
 Asignatura: Diseño de Algoritmos
 
